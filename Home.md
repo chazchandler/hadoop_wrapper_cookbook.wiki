@@ -8,7 +8,7 @@
   "description": "Wrapper for Hadoop2 Master Node with YARN, HDFS, ZK, and HBASE",
   "json_class": "Chef::Role",
   "default_attributes": {
-    "domain": "chaznet.local",
+    "domain": "example.com",
     "hbase": {
       "hbase_site": {
         "hbase.rootdir": "hdfs://%host.service.hadoop-hdfs-namenode%/hbase",
